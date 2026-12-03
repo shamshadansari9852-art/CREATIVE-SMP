@@ -1,0 +1,10 @@
+{
+  "serverName": "CREATIVE SMP",
+  "serverIp": "creativesmp.pixelforge.gg",
+  "bedrockPort": 26062,
+  "bedrockPlayersCanJoin": true, 
+  "discordLink": "https://discord.gg/S763GafZPR",
+  "logoPath": "logo.jpg",
+  "defaultColour": "red",
+  "_defaultColourHelp": "Choose red, blue, yellow, purple, white, pink, or orange."
+}
